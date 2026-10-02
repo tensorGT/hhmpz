@@ -1,0 +1,21 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+!keywatch-api/.env.example
+
+# Local scratch / notes
+list.txt
+*.log
+*.tmp
+
+# Node / frontend builds
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Go / OS artifacts
+*.exe
+*.test
+.DS_Store
+Thumbs.db
